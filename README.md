@@ -1,5 +1,7 @@
 # Galaxy on Fire native remake
 
+<img src="docs/branding/icon.png" alt="Galaxy on Fire remake" width="96" height="96" align="right">
+
 An independent Godot engine for **Galaxy on Fire 1, iPhone edition**. Supply your
 own compatible IPA; the engine imports its ships, environments, artwork, music,
 text, missions and catalogues locally. No original game content is included.
@@ -8,9 +10,9 @@ text, missions and catalogues locally. No original game content is included.
 
 Captured in the remake using locally imported game assets.
 
-![Galaxy on Fire remake — cinematic screenshot 1](https://i.imgur.com/sA5bYTF.jpeg)
-![Galaxy on Fire remake — cinematic screenshot 2](https://i.imgur.com/ZGKAZZU.jpeg)
-![Galaxy on Fire remake — cinematic screenshot 3](https://i.imgur.com/qJOEQEk.jpeg)
+![A fighter crossing an asteroid field between a station, a moon and a blue planet](docs/screenshots/asteroid-field-station.jpg)
+![Two fighters flying toward an orange planet ringed by asteroids](docs/screenshots/wingmen-desert-planet.jpg)
+![A dark cruiser with a green engine trail before a nebula and two planets](docs/screenshots/void-cruiser.jpg)
 
 ## Reference wiki
 
